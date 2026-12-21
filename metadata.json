@@ -1,0 +1,6 @@
+{
+  "name": "KEMNHAUHOC — Nền tảng Học kèm 1-1 Trực tuyến THPT",
+  "description": "Nền tảng EdTech học kèm 1-1 trực tuyến dành cho học sinh THPT (Khối 10–12) kết nối Mentor chất lượng cao, quản lý pháp lý phụ huynh và luyện tập giữ chân người học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
